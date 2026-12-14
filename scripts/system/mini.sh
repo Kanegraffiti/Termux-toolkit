@@ -18,7 +18,7 @@ EOF
 case ${1:-} in
   man)
     shift
-    exec bash "$(command -v mini-man)" "$@"
+    exec bash "$(dirname "${BASH_SOURCE[0]}")/mini-man" "$@"
     ;;
   -h|--help|"") usage ;;
   *)

@@ -1,0 +1,5 @@
+graft scripts
+prune scripts/test
+graft man
+graft tools
+include VERSION

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kanegraffiti-termux-toolkit"
+version = "1.0.0a1"
+description = "Termux-first command-line utilities for Android developers"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.scripts]
+ttk = "ttk_cli.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Kanegraffiti/Termux-toolkit"
+
+[tool.setuptools]
+packages = ["ttk_cli"]

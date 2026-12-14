@@ -37,7 +37,7 @@ case $method in
       echo "❌ sha1sum not installed" >&2
       read -rp "Install via pkg-toolkit.sh? (y/N) " ans
       if [[ $ans == [yY] ]]; then
-        "$HOME/.termux-toolkit/tools/pkg-toolkit.sh" require coreutils || true
+        bash "$TOOLKIT_ROOT/scripts/system/pkg-toolkit.sh" require coreutils || true
       fi
       exit 1
     fi

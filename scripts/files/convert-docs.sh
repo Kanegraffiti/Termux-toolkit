@@ -29,7 +29,7 @@ require() {
     echo "❌ $1 not installed" >&2
     read -rp "Install via pkg-toolkit.sh? (y/N) " ans
     if [[ $ans == [yY] ]]; then
-      "$HOME/.termux-toolkit/tools/pkg-toolkit.sh" require "$1" || true
+      bash "$TOOLKIT_ROOT/scripts/system/pkg-toolkit.sh" require "$1" || true
     fi
     exit 1
   fi
