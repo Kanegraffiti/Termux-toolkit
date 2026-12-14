@@ -9,7 +9,7 @@ usage() {
   echo "Usage: mini-man [category] [tool]"
 }
 
-MAN_DIR="$HOME/.termux-toolkit/man"
+MAN_DIR="$TOOLKIT_ROOT/man"
 
 if [[ ${1:-} == "-h" || ${1:-} == "--help" ]]; then
   usage

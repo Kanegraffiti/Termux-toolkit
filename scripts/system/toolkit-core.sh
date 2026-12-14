@@ -11,9 +11,11 @@ resolve_toolkit_root() {
     [[ $file != /* ]] && src="$(dirname "$src")/$file" || src="$file"
   done
   src="$(realpath "$src")"
-  echo "$(dirname "$src")/../.." | xargs realpath
+  realpath "$(dirname "$src")/../.."
 }
 export TOOLKIT_ROOT="$(resolve_toolkit_root)"
+
+mini-man() { bash "$TOOLKIT_ROOT/scripts/system/mini-man" "$@"; }
 
 # ---------- CONFIG ----------
 CFG_FILE="$HOME/.termux-toolkit/config"

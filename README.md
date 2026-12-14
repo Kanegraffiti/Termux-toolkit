@@ -22,6 +22,25 @@ The project is currently in **v1.0-alpha**.
 - 📦 **client delivery**: `client-package`, `handoff-report`, `repo-status-all`
 
 ## Installation
+
+### Python package
+
+On Termux or Linux with Python 3.9+, Bash and the utilities required by each
+tool, install the packaged `ttk` dispatcher with pipx:
+
+```bash
+pipx install kanegraffiti-termux-toolkit
+ttk version
+ttk update
+```
+
+You can also install it with pip inside a virtual environment. The packaged
+edition exposes tools through `ttk run <tool>`, not separate commands on PATH.
+Some tools need Termux or Android features; package installation does not make
+those tools portable. The package doesn't replace a Git installation. Check
+`command -v ttk` if both installers are present.
+
+### Existing Termux Git installer
 ```bash
 pkg install git -y
 git clone https://github.com/Kanegraffiti/Termux-toolkit.git
