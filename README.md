@@ -10,16 +10,14 @@ The project is currently in **v1.0-alpha**.
 - New developer utilities in `mini-man dev`
 - Security tools for backups and malware scans in `mini-man security`
 
-![demo](docs/screenshot.png)
-
 ### Categories
-- 🛠 **files**: `move-files`, `batch-rename`
-- 🔒 **security**: `backup-data`, `antivirus-scan`
-- 🧑‍💻 **dev**: `newproject`
-- 🌐 **network**: `ping-check`, `dns-debug`
-- 🌍 **website projects**: `project-find`, `project-info`, `site-open`, `site-status`, `site-stop`
-- 🧰 **project rescue**: `site-doctor`, `site-build-check`, `site-env-check`, `secret-check`
-- 📦 **client delivery**: `client-package`, `handoff-report`, `repo-status-all`
+- **File management:** `move-files`, `batch-rename`
+- **Security:** `backup-data`, `antivirus-scan`
+- **Development:** `newproject`
+- **Networking:** `ping-check`, `dns-debug`
+- **Website projects:** `project-find`, `project-info`, `site-open`, `site-status`, `site-stop`
+- **Project rescue:** `site-doctor`, `site-build-check`, `site-env-check`, `secret-check`
+- **Client delivery:** `client-package`, `handoff-report`, `repo-status-all`
 
 ## Installation
 
