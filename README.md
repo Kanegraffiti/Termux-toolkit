@@ -119,6 +119,12 @@ client-package ./client-site --dry-run
 handoff-report ./client-site
 ```
 
+For a read-only report that another tool can consume, run
+`ttk run site-env-check ./client-site --json` (or `site-env-check ./client-site --json`
+with the Bash installation). Use an exact folder, not a search term or ZIP.
+The versioned report lists missing key names only, never values. See
+[the manual](man/dev/site-env-check.man) for report fields and exit codes.
+
 ### Security Module
 Run `mini-man security` to view commands such as malware scans, backups and network checks.
 
