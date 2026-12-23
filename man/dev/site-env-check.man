@@ -1,6 +1,17 @@
 site-env-check - compare environment-variable names without showing values
 
 USAGE
-  site-env-check <project> [--example <file>] [--env <file>]
+  site-env-check <project> [--example <file>] [--env <file>] [--json]
 
 Returns a failure status when required keys are missing.
+
+JSON OUTPUT
+  Pass an exact project directory when using --json. This mode does not search
+  for projects, extract ZIPs, source .env files, or change the project.
+  Example: {"schema_version":1,"status":"missing","missing_keys":["API_URL"]}
+
+  Status is "ok" (exit 0) or "missing" (exit 1). Missing keys are sorted, unique,
+  and empty for "ok". A missing .env counts as having no keys. A missing example,
+  invalid directory or unreadable input exits 2 with no JSON on stdout.
+  Reports contain no values or file paths. This is a key presence check, not a
+  check that values are valid or nonempty.
